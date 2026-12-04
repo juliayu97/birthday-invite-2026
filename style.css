@@ -1045,7 +1045,7 @@ button {
 /* Heart */
 .heading-heart {
   position: absolute;
-  top: 12px;
+  top: -8px;
   left: 50%;
   transform: translateX(-50%);
   color: #d58b8a;
@@ -1058,7 +1058,7 @@ button {
 /* Two-line heading */
 .heading-title {
   position: absolute;
-  top: 68px;
+  top: 48px;
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -1076,7 +1076,7 @@ button {
 /* Golden sparkles */
 .heading-sparkle {
   position: absolute;
-  top: 132px;
+  top: 112px;
   color: #e2ae45;
   font-size: 34px;
   animation: sparkle-glow 2s ease-in-out infinite;
@@ -1094,7 +1094,7 @@ button {
 /* Curved side decorations */
 .heading-curve {
   position: absolute;
-  top: 85px;
+  top: 65px;
   width: 25px;
   height: 60px;
   border-color: #a66f50;
