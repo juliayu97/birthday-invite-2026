@@ -267,7 +267,7 @@ button {
   max-width: 25ch;
   margin: 0;
   color: #ad4d6c;
-  font-size: 1.8rem;
+  font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.35;
 }
@@ -974,7 +974,7 @@ button {
   
   .response {
     width: 140px;
-    height: 56px;
+    height: 50px;
   }
 
   .response-buttons {
