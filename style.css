@@ -105,7 +105,7 @@ button {
   justify-content: center;
   gap: clamp(12px, 8vw, 66px);
   justify-self: center;
-  transform: translateY(clamp(48px, 16vh, 105px));
+  transform: translateY(clamp(-20px, -2vh, -10px));
 }
 
 .cat-mascot {
@@ -442,6 +442,7 @@ button {
   color: var(--soft-brown);
   font-size: 0.75rem;
   text-align: center;
+  transform: translateY(-225px);
 }
 
 .decoration {
@@ -616,7 +617,7 @@ button {
     width: 100%;
     min-height: 280px;
     gap: clamp(10px, 6vw, 25px);
-    transform: translateY(clamp(38px, 11vh, 80px));
+    transform: translateY(clamp(-20px, -2vh, -10px));
   }
 
   .cat-mascot {
@@ -889,12 +890,12 @@ button {
     transform: translate(-50%, -50%) scale(1);
   }
 
-  /* Keep replay button in its original position */
+  /*Replay button */
   .controls,
   .invitation.is-open .controls {
     position: relative;
     z-index: 30;
-    transform: none;
+    transform: translateY(-200px);
   }
 }
 
@@ -939,7 +940,7 @@ button {
   .invitation.is-open .controls {
     position: relative;
     z-index: 30;
-    transform: none;
+    transform: translateY(-225px);
   }
 
   .replay-button {
@@ -1020,3 +1021,113 @@ button {
   transform: scale(0.98);
 }
 
+/* ===== Decorative heading only ===== */
+
+.page-header {
+  overflow: visible;
+}
+
+.designed-heading {
+  position: relative;
+  display: block;
+  width: min(100%, 360px);
+  height: 1.2em;
+  margin: 0 auto;
+  overflow: visible;
+  transform: translateY(140px);
+}
+
+/* Invisible text preserves the original header height */
+.heading-spacer {
+  visibility: hidden;
+}
+
+/* Heart */
+.heading-heart {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #d58b8a;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  line-height: 1;
+  animation: heart-float 2.5s ease-in-out infinite;
+}
+
+/* Two-line heading */
+.heading-title {
+  position: absolute;
+  top: 68px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  color: #925b40;
+  font-family: "Trebuchet MS", sans-serif;
+  font-size: clamp(27px, 7vw, 34px);
+  font-weight: 800;
+  line-height: 1.05;
+  text-align: center;
+}
+
+/* Golden sparkles */
+.heading-sparkle {
+  position: absolute;
+  top: 132px;
+  color: #e2ae45;
+  font-size: 34px;
+  animation: sparkle-glow 2s ease-in-out infinite;
+}
+
+.sparkle-left {
+  left: 12%;
+}
+
+.sparkle-right {
+  right: 12%;
+  animation-delay: .7s;
+}
+
+/* Curved side decorations */
+.heading-curve {
+  position: absolute;
+  top: 85px;
+  width: 25px;
+  height: 60px;
+  border-color: #a66f50;
+  border-style: solid;
+  border-width: 0;
+}
+
+.curve-left {
+  left: 2%;
+  border-left-width: 3px;
+  border-radius: 70% 0 0 70%;
+  transform: rotate(12deg);
+}
+
+.curve-right {
+  right: 2%;
+  border-right-width: 3px;
+  border-radius: 0 70% 70% 0;
+  transform: rotate(-12deg);
+}
+
+@keyframes heart-float {
+  0%, 100% { margin-top: 0; }
+  50% { margin-top: -5px; }
+}
+
+@keyframes sparkle-glow {
+  0%, 100% {
+    opacity: .7;
+    scale: .9;
+  }
+  50% {
+    opacity: 1;
+    scale: 1.12;
+  }
+}
