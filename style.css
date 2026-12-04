@@ -881,7 +881,7 @@ button {
   /* Center invitation in the space between heading and replay */
   .invitation.is-open .invitation-card {
     position: fixed;
-    top: 70%;
+    top: 60%;
     left: 50%;
 
     width: min(520px, calc(100vw - 80px));
@@ -917,7 +917,7 @@ button {
   /* Invitation card adapts to available screen space */
   .invitation.is-open .invitation-card {
     position: fixed;
-    top: 70%;
+    top: 60%;
     left: 50%;
 
     width: calc(100vw - 32px);
