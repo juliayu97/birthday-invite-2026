@@ -442,7 +442,7 @@ button {
   color: var(--soft-brown);
   font-size: 0.75rem;
   text-align: center;
-  transform: translateY(-225px);
+  transform: translateY(-35px);
 }
 
 .decoration {
@@ -940,7 +940,7 @@ button {
   .invitation.is-open .controls {
     position: relative;
     z-index: 30;
-    transform: translateY(-225px);
+    transform: translateY(-35px);
   }
 
   .replay-button {
@@ -1034,7 +1034,7 @@ button {
   height: 1.2em;
   margin: 0 auto;
   overflow: visible;
-  transform: translateY(140px);
+  transform: translateY(0px);
 }
 
 /* Invisible text preserves the original header height */
