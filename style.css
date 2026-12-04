@@ -39,19 +39,19 @@ button {
   display: grid;
   min-height: 100vh;
   min-height: 100svh;
-  grid-template-rows: auto minmax(280px, 1fr) auto auto auto;
+  grid-template-rows: auto minmax(280px, 1fr) auto auto;
   overflow: hidden;
   padding: 26px 18px 12px;
   isolation: isolate;
 }
 
-/* .page-header {
+.page-header {
   position: relative;
   z-index: 1;
   text-align: center;
-} */
+} 
 
-/* .page-header h1 {
+.page-header h1 {
   position: relative;
   display: inline-block;
   margin: 0;
@@ -60,7 +60,7 @@ button {
   font-weight: 700;
   letter-spacing: 0.015em;
   line-height: 1.2;
-} */
+} 
 
 .title-decoration {
   position: absolute;
@@ -1020,111 +1020,3 @@ button {
   transform: scale(0.98);
 }
 
-/* Invitation heading design */
-.page-header {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  text-align: center;
-}
-
-.invitation-heading {
-  position: relative;
-  width: min(100%, 360px);
-  min-height: 170px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-.heading-heart {
-  color: #d58b8a;
-  font-family: Georgia, serif;
-  font-size: 52px;
-  line-height: 1;
-  margin-bottom: 12px;
-  animation: heart-float 2.5s ease-in-out infinite;
-}
-
-.heading-title {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 0;
-  color: #925b40;
-  font-family: "Trebuchet MS", sans-serif;
-  font-size: clamp(27px, 7vw, 34px);
-  font-weight: 800;
-  line-height: 1.05;
-  text-align: center;
-}
-
-.heading-sparkle {
-  position: absolute;
-  bottom: 12px;
-  color: #e2ae45;
-  font-size: 37px;
-  animation: sparkle-glow 2s ease-in-out infinite;
-}
-
-.sparkle-left { left: 9%; }
-.sparkle-right {
-  right: 9%;
-  animation-delay: .7s;
-}
-
-.heading-curve {
-  position: absolute;
-  top: 48%;
-  width: 25px;
-  height: 62px;
-  border-color: #a66f50;
-  border-style: solid;
-  border-width: 0;
-}
-
-.curve-left {
-  left: 2%;
-  border-left-width: 3px;
-  border-radius: 70% 0 0 70%;
-  transform: translateY(-50%) rotate(12deg);
-}
-
-.curve-right {
-  right: 2%;
-  border-right-width: 3px;
-  border-radius: 0 70% 70% 0;
-  transform: translateY(-50%) rotate(-12deg);
-}
-
-.curve-left::before,
-.curve-right::before {
-  content: "";
-  position: absolute;
-  top: -5px;
-  width: 14px;
-  height: 3px;
-  border-radius: 5px;
-  background: #a66f50;
-}
-
-.curve-left::before {
-  right: -8px;
-  transform: rotate(45deg);
-}
-
-.curve-right::before {
-  left: -8px;
-  transform: rotate(-45deg);
-}
-
-@keyframes heart-float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
-}
-
-@keyframes sparkle-glow {
-  0%, 100% { opacity: .7; transform: scale(.9); }
-  50% { opacity: 1; transform: scale(1.12); }
-}
