@@ -971,6 +971,16 @@ button {
     width: 100%;
     max-width: 100%;
   }
+  
+  .response {
+    width: 140px;
+    height: 60px;
+  }
+
+  .response-buttons {
+    gap: 12px;
+  }
+}
 }
 
 .letter-reveal {
