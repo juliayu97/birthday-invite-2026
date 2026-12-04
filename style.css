@@ -1159,3 +1159,8 @@ button {
     scale: 1.12;
   }
 }
+
+.cat-face {
+  font-size: 0.8em;
+  font-weight: 400;
+}
