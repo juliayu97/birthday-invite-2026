@@ -293,7 +293,7 @@ button {
 }
 
 .response {
-  min-height: 30px;
+  min-height: 36px;
   padding: 7px 15px;
   border: 0;
   border-radius: 999px;
@@ -312,7 +312,7 @@ button {
 
 .response {
   width: 150px;
-  height: 64px;
+  height: 56px;
   box-sizing: border-box;
   display: inline-flex;
   justify-content: center;
@@ -974,7 +974,7 @@ button {
   
   .response {
     width: 140px;
-    height: 60px;
+    height: 56px;
   }
 
   .response-buttons {
