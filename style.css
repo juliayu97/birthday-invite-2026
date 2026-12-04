@@ -442,7 +442,7 @@ button {
   color: var(--soft-brown);
   font-size: 0.75rem;
   text-align: center;
-  transform: translateY(-35px);
+  transform: translateY(0px);
 }
 
 .decoration {
@@ -940,7 +940,7 @@ button {
   .invitation.is-open .controls {
     position: relative;
     z-index: 30;
-    transform: translateY(-35px);
+    transform: translateY(0px);
   }
 
   .replay-button {
